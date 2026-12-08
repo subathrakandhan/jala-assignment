@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Access and Properties</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #243b55;
+        }
+
+        button {
+            background-color: #243b55;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        input {
+            padding: 9px;
+            margin: 5px;
+        }
+
+        .output {
+            background-color: #e8f0f8;
+            padding: 12px;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>JavaScript Access and Properties</h1>
+        <p>JALA Academy - Assignment 4</p>
+    </header>
+
+
+    <!-- TASK 1: THIS KEYWORD -->
+
+    <section>
+
+        <h2>1. JavaScript This Keyword</h2>
+
+        <p>
+            Click the button to make the button disappear.
+        </p>
+
+        <button onclick="hideButton(this)">
+            Click to Disappear
+        </button>
+
+        <button onclick="hideButton(this)">
+            Remove This Button
+        </button>
+
+    </section>
+
+
+    <!-- TASK 2: CALL AND APPLY -->
+
+    <section>
+
+        <h2>2. Call() and Apply()</h2>
+
+        <button onclick="useCall()">
+            Execute Call()
+        </button>
+
+        <button onclick="useApply()">
+            Execute Apply()
+        </button>
+
+        <div class="output" id="callOutput">
+            Output will appear here.
+        </div>
+
+    </section>
+
+
+    <!-- TASK 3: SIMPLE COUNTER -->
+
+    <section>
+
+        <h2>3. Simple Counter</h2>
+
+        <h3 id="count">Count: 0</h3>
+
+        <button onclick="incrementCount()">
+            Count
+        </button>
+
+        <button onclick="resetCount()">
+            Reset
+        </button>
+
+    </section>
+
+
+    <!-- TASK 4: GETTER AND SETTER -->
+
+    <section>
+
+        <h2>4. Counter Using Getter and Setter</h2>
+
+        <h3 id="getterCount">Counter: 0</h3>
+
+        <button onclick="increaseGetterCount()">
+            Increase
+        </button>
+
+        <button onclick="decreaseGetterCount()">
+            Decrease
+        </button>
+
+        <br><br>
+
+        <label>Set Counter Value:</label>
+
+        <input type="number" id="newValue"
+               placeholder="Enter value">
+
+        <button onclick="setCounterValue()">
+            Set Value
+        </button>
+
+    </section>
+
+
+    <!-- TASK 5: OBJECT PROTOTYPES -->
+
+    <section>
+
+        <h2>5. Object Prototypes</h2>
+
+        <button onclick="showStudentDetails()">
+            Show Student Details
+        </button>
+
+        <div class="output" id="studentOutput">
+            Student details will appear here.
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>JavaScript Assignment - JALA Academy</p>
+        <p>Created by Subathra</p>
+    </footer>
+
+
+    <script>
+
+        
+
+        function hideButton(button) {
+
+            button.style.display = "none";
+
+        }
+
+
+        
+
+        let student = {
+            name: "Subathra",
+            course: "JavaScript"
+        };
+
+        function displayDetails(city, country) {
+
+            return "Name: " + this.name +
+                   "<br>Course: " + this.course +
+                   "<br>City: " + city +
+                   "<br>Country: " + country;
+
+        }
+
+        function useCall() {
+
+            let result = displayDetails.call(
+                student, "Chennai", "India"
+            );
+
+            document.getElementById("callOutput").innerHTML =
+                "<b>Call() Output:</b><br>" + result;
+
+        }
+
+        function useApply() {
+
+            let result = displayDetails.apply(
+                student, ["Chennai", "India"]
+            );
+
+            document.getElementById("callOutput").innerHTML =
+                "<b>Apply() Output:</b><br>" + result;
+
+        }
+
+
+        
+
+        let count = 0;
+
+        function incrementCount() {
+
+            count++;
+
+            document.getElementById("count").innerHTML =
+                "Count: " + count;
+
+        }
+
+        function resetCount() {
+
+            count = 0;
+
+            document.getElementById("count").innerHTML =
+                "Count: " + count;
+
+        }
+
+
+       
+
+        class Counter {
+
+            constructor(value) {
+
+                this._count = value;
+
+            }
+
+            get count() {
+
+                return this._count;
+
+            }
+
+            set count(value) {
+
+                if (Number.isFinite(value)) {
+
+                    this._count = value;
+
+                }
+
+            }
+
+        }
+
+        let myCounter = new Counter(0);
+
+        function increaseGetterCount() {
+
+            myCounter.count = myCounter.count + 1;
+
+            displayGetterCount();
+
+        }
+
+        function decreaseGetterCount() {
+
+            myCounter.count = myCounter.count - 1;
+
+            displayGetterCount();
+
+        }
+
+        function setCounterValue() {
+
+            let value = Number(
+                document.getElementById("newValue").value
+            );
+
+            if (document.getElementById("newValue").value !== "") {
+
+                myCounter.count = value;
+
+                displayGetterCount();
+
+            }
+
+        }
+
+        function displayGetterCount() {
+
+            document.getElementById("getterCount").innerHTML =
+                "Counter: " + myCounter.count;
+
+        }
+
+
+        
+
+        function Student(name, course) {
+
+            this.name = name;
+
+            this.course = course;
+
+        }
+
+        Student.prototype.city = "Chennai";
+
+        Student.prototype.greet = function() {
+
+            return "Welcome " + this.name;
+
+        };
+
+        Student.prototype.showCourse = function() {
+
+            return "Learning " + this.course;
+
+        };
+
+        function showStudentDetails() {
+
+            let s1 = new Student("Subathra", "JavaScript");
+
+            document.getElementById("studentOutput").innerHTML =
+                s1.greet() +
+                "<br>Name: " + s1.name +
+                "<br>Course: " + s1.course +
+                "<br>City: " + s1.city +
+                "<br>" + s1.showCourse();
+
+        }
+
+    </script>
+
+</body>
+</html>

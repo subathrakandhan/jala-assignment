@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Page Adjustments</title>
+
+    <style>
+
+        /* General Styling */
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f6fc;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #243b55;
+        }
+
+
+        /* TASK 1: TABLE BORDER AND HOVER */
+
+        table {
+            width: 100%;
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: lightblue;
+        }
+
+
+        /* TASK 2: VISIBILITY */
+
+        .hidden-box {
+            visibility: hidden;
+            background-color: lightcoral;
+            padding: 15px;
+        }
+
+        .visible-box {
+            visibility: visible;
+            background-color: lightgreen;
+            padding: 15px;
+        }
+
+        .collapse-table tr.collapse-row {
+            visibility: collapse;
+        }
+
+
+        /* DISPLAY PROPERTIES */
+
+        .none-box {
+            display: none;
+        }
+
+        .inline-box {
+            display: inline;
+            background-color: lightblue;
+            padding: 10px;
+        }
+
+        .block-box {
+            display: block;
+            background-color: lightgreen;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        .contents-box {
+            display: contents;
+        }
+
+        .contents-box p {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        .list-box {
+            display: list-item;
+            margin-left: 40px;
+            padding: 5px;
+        }
+
+
+        /* TASK 3: LONG PAGE AND SMOOTH SCROLL */
+
+        .long-content {
+            height: 500px;
+            background-color: #e0eaf5;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .scroll-link {
+            display: inline-block;
+            background-color: #243b55;
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+
+
+        /* TASK 4: PADDING AND MARGIN */
+
+        .padding-box {
+            background-color: lightblue;
+            padding: 40px;
+            border: 2px solid blue;
+        }
+
+        .margin-box {
+            background-color: lightgreen;
+            margin: 40px;
+            padding: 15px;
+            border: 2px solid green;
+        }
+
+        .spacing-box {
+            background-color: lightyellow;
+            padding: 10px 30px 20px 40px;
+            margin: 20px 40px;
+            border: 2px solid orange;
+        }
+
+
+        /* TASK 5: MULTIPLE BACKGROUND IMAGES */
+
+        .background-box {
+            height: 300px;
+
+            background-image:
+                url("https://images.unsplash.com/photo-1497366754035-f200968a6e72"),
+                url("https://images.unsplash.com/photo-1497366811353-6870744d04b2");
+
+            background-size: 50% 100%, 50% 100%;
+
+            background-position: left top, right top;
+
+            background-repeat: no-repeat, no-repeat;
+
+            border: 2px solid black;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body id="top">
+
+    <header>
+
+        <h1>CSS Page Adjustments</h1>
+
+        <p>JALA Academy - Assignment 5</p>
+
+    </header>
+
+
+
+    <section>
+
+        <h2>1. Table Border and Hover Effect</h2>
+
+        <p>Move your mouse over the table rows to change their color.</p>
+
+        <table>
+
+            <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>Course</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Subathra</td>
+                <td>HTML</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Arun</td>
+                <td>CSS</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Priya</td>
+                <td>JavaScript</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+
+    <section>
+
+        <h2>2. Visibility Properties</h2>
+
+        <h3>Visibility Hidden</h3>
+
+        <p>Before Hidden Element</p>
+
+        <div class="hidden-box">
+            This element is hidden.
+        </div>
+
+        <p>After Hidden Element - Space is still available.</p>
+
+
+        <h3>Visibility Visible</h3>
+
+        <div class="visible-box">
+            This element is visible.
+        </div>
+
+
+        <h3>Visibility Collapse</h3>
+
+        <table class="collapse-table">
+
+            <tr>
+                <td>Row 1</td>
+                <td>Visible Row</td>
+            </tr>
+
+            <tr class="collapse-row">
+                <td>Row 2</td>
+                <td>Collapsed Row</td>
+            </tr>
+
+            <tr>
+                <td>Row 3</td>
+                <td>Visible Row</td>
+            </tr>
+
+        </table>
+
+
+        <h3>Display None</h3>
+
+        <div class="none-box">
+            This element is not displayed.
+        </div>
+
+        <p>Display none element is not visible and takes no layout space.</p>
+
+
+        <h3>Display Inline</h3>
+
+        <div class="inline-box">Inline Element 1</div>
+
+        <div class="inline-box">Inline Element 2</div>
+
+
+        <h3>Display Block</h3>
+
+        <span class="block-box">Block Element 1</span>
+
+        <span class="block-box">Block Element 2</span>
+
+
+        <h3>Display Contents</h3>
+
+        <div class="contents-box">
+            <p>Contents Element 1</p>
+            <p>Contents Element 2</p>
+        </div>
+
+
+        <h3>Display List Item</h3>
+
+        <div class="list-box">HTML</div>
+
+        <div class="list-box">CSS</div>
+
+        <div class="list-box">JavaScript</div>
+
+    </section>
+
+
+
+    <section>
+
+        <h2>3. Smooth Scrolling Page</h2>
+
+        <a href="#bottom" class="scroll-link">
+            Click to go to bottom of page
+        </a>
+
+        <div class="long-content">
+
+            <h3>Welcome to CSS Learning</h3>
+
+            <p>
+                CSS is used to style and design web pages.
+            </p>
+
+            <p>
+                CSS provides properties for colors,
+                backgrounds, borders and layouts.
+            </p>
+
+            <p>
+                Scroll behavior is set to smooth.
+            </p>
+
+        </div>
+
+        <a href="#top" class="scroll-link">
+            Click to go to top of page
+        </a>
+
+    </section>
+
+
+
+    <section>
+
+        <h2>4. Padding and Margin</h2>
+
+        <h3>Padding Example</h3>
+
+        <div class="padding-box">
+            This box has 40px padding.
+        </div>
+
+        <h3>Margin Example</h3>
+
+        <div class="margin-box">
+            This box has 40px margin.
+        </div>
+
+        <h3>Different Padding and Margin Sizes</h3>
+
+        <div class="spacing-box">
+            Top: 10px, Right: 30px,
+            Bottom: 20px, Left: 40px.
+        </div>
+
+    </section>
+
+
+
+    <section>
+
+        <h2>5. Multiple Background Images</h2>
+
+        <p>
+            Two background images are displayed
+            with adjustable sizes.
+        </p>
+
+        <div class="background-box"></div>
+
+    </section>
+
+
+
+    <footer id="bottom">
+
+        <p>JALA Academy - CSS Assignment</p>
+
+        <p>Created by Subathra</p>
+
+        <a href="#top" style="color:white;">
+            Back to Top
+        </a>
+
+    </footer>
+
+
+</body>
+</html>

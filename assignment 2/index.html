@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML5 Input Attributes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #243b55;
+        }
+
+        input, button {
+            padding: 8px;
+            margin: 6px;
+        }
+
+        button {
+            background-color: #243b55;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        iframe {
+            width: 100%;
+            height: 150px;
+            border: 1px solid gray;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML5 Input Attributes and Restrictions</h1>
+        <p>Student Registration Form</p>
+    </header>
+
+
+    <section>
+
+        <h2>1. Basic Input Types</h2>
+
+        <form action="#" method="get">
+
+            <label>Username:</label>
+            <input type="text" placeholder="Enter username">
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <br><br>
+
+            <label>Hobbies:</label>
+            <input type="checkbox" value="Reading"> Reading
+            <input type="checkbox" value="Music"> Music
+            <input type="checkbox" value="Sports"> Sports
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+            <button type="button" onclick="alert('Hello Student!')">
+                Click Me
+            </button>
+
+        </form>
+
+    </section>
+
+
+    
+
+    <section>
+
+        <h2>2. HTML5 Input Types</h2>
+
+        <form>
+
+            <label>Age (Number):</label>
+            <input type="number" min="18" max="60">
+            <br><br>
+
+            <label>Range:</label>
+            <input type="range" min="0" max="100">
+            <br><br>
+
+            <label>Select Color:</label>
+            <input type="color">
+            <br><br>
+
+            <label>Date:</label>
+            <input type="date">
+            <br><br>
+
+            <label>Upload File:</label>
+            <input type="file">
+            <br><br>
+
+            <label>Select Time:</label>
+            <input type="time">
+            <br><br>
+
+            <label>Select Month:</label>
+            <input type="month">
+            <br><br>
+
+            <label>Select Week:</label>
+            <input type="week">
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter email">
+            <br><br>
+
+        </form>
+
+    </section>
+
+
+    
+
+    <section>
+
+        <h2>3. Input Attributes and Restrictions</h2>
+
+        <form>
+
+            <label>Disabled:</label>
+            <input type="text" value="Disabled Input" disabled>
+            <br><br>
+
+            <label>Maximum Value:</label>
+            <input type="number" max="100">
+            <br><br>
+
+            <label>Maximum Length:</label>
+            <input type="text" maxlength="10"
+                   placeholder="Maximum 10 characters">
+            <br><br>
+
+            <label>Minimum Value:</label>
+            <input type="number" min="10">
+            <br><br>
+
+            <label>Readonly:</label>
+            <input type="text" value="Cannot Edit" readonly>
+            <br><br>
+
+            <label>Required:</label>
+            <input type="text" required
+                   placeholder="This field is required">
+            <br><br>
+
+            <label>Size:</label>
+            <input type="text" size="30"
+                   placeholder="Input size is 30">
+            <br><br>
+
+            <label>Value:</label>
+            <input type="text" value="HTML5">
+            <br><br>
+
+            <button type="submit">Submit Restrictions</button>
+
+        </form>
+
+    </section>
+
+
+    
+
+    <section>
+
+        <h2>4. Target Attribute</h2>
+
+        <p>Open Google in a new tab:</p>
+
+        <a href="https://www.google.com"
+           target="_blank">
+            Open Google - New Tab
+        </a>
+
+        <br><br>
+
+        <p>Open this link in the same tab:</p>
+
+        <a href="#home" target="_self">
+            Open Home - Same Tab
+        </a>
+
+        <br><br>
+
+        <p>Open JALA Academy:</p>
+
+        <a href="https://jalaacademy.com"
+           target="_blank">
+            Visit JALA Academy
+        </a>
+
+    </section>
+
+
+    
+
+    <section>
+
+        <h2>5. Iframe Example</h2>
+
+        <p>Iframe displays another HTML document inside a webpage.</p>
+
+        <iframe
+            title="HTML information"
+            srcdoc="<h2>Welcome to HTML5</h2><p>HTML is used to create web pages.</p>">
+        </iframe>
+
+    </section>
+
+
+    
+
+    <section>
+
+        <h2>Marquee Example</h2>
+
+        <marquee direction="left">
+            Welcome to JALA Academy - Learn HTML5 and Web Development!
+        </marquee>
+
+        <br>
+
+        <marquee direction="right">
+            Practice HTML5 Input Attributes.
+        </marquee>
+
+    </section>
+
+
+    <footer>
+
+        <p>HTML5 Assignment - JALA Academy</p>
+        <p>Created by Subathra</p>
+
+    </footer>
+
+</body>
+</html>

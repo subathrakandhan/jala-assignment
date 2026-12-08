@@ -1,0 +1,178 @@
+
+
+
+/* Common body styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* TASK 2: Background properties */
+
+    background-color: #e8f0f8;
+
+    background-image: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72");
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    background-size: cover;
+}
+
+
+/* Header styling */
+
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* Navigation styling */
+
+nav {
+    background-color: #141e30;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+
+/* Common section styling */
+
+.card {
+    background-color: rgba(255, 255, 255, 0.95);
+    margin: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+/* TASK 3: DIFFERENT BORDER STYLES */
+
+.border-box {
+    padding: 20px;
+    margin: 20px;
+
+    border-top: 5px solid red;
+    border-right: 5px dashed blue;
+    border-bottom: 5px dotted green;
+    border-left: 5px double orange;
+}
+
+.dotted-box {
+    border: 3px dotted purple;
+    padding: 15px;
+}
+
+.dashed-box {
+    border: 3px dashed blue;
+    padding: 15px;
+}
+
+.solid-box {
+    border: 3px solid green;
+    padding: 15px;
+}
+
+
+
+
+
+/* Width in pixels */
+
+.pixel-box {
+    background-color: lightblue;
+    width: 250px;
+    padding: 15px;
+}
+
+
+/* Width in percentage */
+
+.percentage-box {
+    background-color: lightgreen;
+    width: 80%;
+    padding: 15px;
+}
+
+
+/* Height in pixels */
+
+.height-pixel {
+    background-color: lightcoral;
+    height: 100px;
+    width: 250px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/* Height in percentage */
+
+.height-parent {
+    height: 200px;
+    background-color: lightgray;
+}
+
+.height-percentage {
+    height: 50%;
+    background-color: lightpink;
+    text-align: center;
+}
+
+
+
+
+/* Font style */
+
+.font-style {
+    font-style: italic;
+}
+
+
+/* Font size */
+
+.font-size {
+    font-size: 25px;
+}
+
+
+/* Font family */
+
+.font-family {
+    font-family: Georgia, serif;
+}
+
+
+/* Font color */
+
+.font-color {
+    color: blue;
+}
+
+
+/* Text alignment */
+
+.text-align {
+    text-align: center;
+}
+
+
+/* Footer styling */
+
+footer {
+    background-color: #141e30;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
